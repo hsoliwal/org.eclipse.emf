@@ -532,8 +532,8 @@ public class BasicEList<E> extends AbstractEList<E> implements RandomAccess, Clo
     //
     grow(size + growth);  
 
-    size += growth;
     int index = size;
+    size += growth;
     for (int i = start; i < end; ++i)
     {
       @SuppressWarnings("unchecked") E object = (E)objects[i];
